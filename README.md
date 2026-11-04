@@ -1,5 +1,7 @@
 # go-booba - Web-based BubbleTea TUIs using libghostty
 
+> **Archival notice:** This repository is being archived. Development has moved to [NimbleTerminal/booba](https://github.com/NimbleTerminal/booba). Please use the new repository for updates, issues, and contributions.
+
 The terminal engine is ntwebterm, formerly NimbleMarkets' ghostty-web fork.
 
 <p>
